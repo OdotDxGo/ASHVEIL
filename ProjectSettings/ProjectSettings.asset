@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 28
+  productGUID: dc1ee66117134f29acd37a1b9ee3ae7b
+  companyName: Forgotten Khan
+  productName: ASHVEIL
+  applicationIdentifier:
+    Standalone: com.Forgotten-Khan.Forgotten-Khan
+  overrideDefaultApplicationIdentifier: 1
+  defaultScreenWidth: 1280
+  defaultScreenHeight: 720
+  runInBackground: 0
+  activeInputHandler: 1

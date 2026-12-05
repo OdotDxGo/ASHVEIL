@@ -1,0 +1,2 @@
+Source supplied by user: fps_dungeon_extras.glb
+Static props extracted with full child transforms and source color, metallic/roughness and normal textures. Scale 0.008 meters per source unit. Modern ammunition and medical boxes excluded from medieval scene.
